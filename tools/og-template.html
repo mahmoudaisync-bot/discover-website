@@ -1,0 +1,28 @@
+<!doctype html>
+<!-- قالب صورة المشاركة (og-image) 1200×630. يصور بـ Edge headless ويحفظ في assets/img/og-image-v3.jpg -->
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; }
+  body { position: relative; background: #051c2c; font-family: "Cairo", sans-serif; }
+  .bg { position: absolute; inset: 0; background: url("../assets/img/photos/s1-abudhabi-skyline.jpg") center 60% / cover; filter: grayscale(.35); }
+  .shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(5,28,44,.80) 0%, rgba(5,28,44,.88) 55%, rgba(3,18,29,.95) 100%); }
+  .content { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 26px; }
+  .logo { width: 640px; height: auto; display: block; }
+  .tag { color: #c9a25c; font-size: 34px; font-weight: 700; margin: 0; letter-spacing: .01em; }
+  .line { width: 90px; height: 2px; background: rgba(201,162,92,.7); }
+  .site { position: absolute; bottom: 30px; left: 0; right: 0; text-align: center; color: rgba(255,255,255,.7); font-size: 22px; font-weight: 500; direction: ltr; letter-spacing: .04em; }
+</style>
+</head>
+<body>
+  <div class="bg"></div><div class="shade"></div>
+  <div class="content">
+    <img class="logo" src="brand-source/logo-dbs-2026-v2-white.png" alt="">
+    <div class="line"></div>
+    <p class="tag">ندير عنك، لتتفرغ لنموك</p>
+  </div>
+  <div class="site">discoverbusinessuae.com</div>
+</body>
+</html>
